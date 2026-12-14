@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Delete Employee</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+            padding: 40px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #dc2626;
+            margin-bottom: 30px;
+        }
+
+        .form-container {
+            width: 450px;
+            margin: auto;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            margin-bottom: 6px;
+            font-weight: bold;
+            color: #374151;
+        }
+
+        input {
+            width: 100%;
+            padding: 11px;
+
+            border: 1px solid #ccc;
+            border-radius: 5px;
+
+            font-size: 15px;
+        }
+
+        .btn {
+            width: 100%;
+
+            margin-top: 25px;
+
+            padding: 12px;
+
+            background-color: #dc2626;
+
+            color: white;
+
+            border: none;
+
+            border-radius: 5px;
+
+            font-size: 16px;
+
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #b91c1c;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <h2>Delete Employee</h2>
+
+
+    <div class="form-container">
+
+        <form action="employee/delete" method="post">
+
+            <input type="hidden"
+                   name="action"
+                   value="delete">
+
+
+            <label>Enter Employee ID</label>
+
+            <input type="number"
+                   name="eid"
+                   required>
+
+
+            <button type="submit" class="btn">
+                Delete Employee
+            </button>
+
+        </form>
+
+    </div>
+
+
+</body>
+</html>

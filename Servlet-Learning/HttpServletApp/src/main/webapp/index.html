@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+    <h2>Student Registration Form</h2>
+
+    <form action="./save" method="post">
+
+        <label for="name">Student Name:</label>
+        <input type="text" id="name" name="studentName"
+               placeholder="Enter your name" required>
+
+        <br><br>
+
+        <label for="contact">Contact Number:</label>
+        <input type="tel" id="contact" name="contactNumber"
+               placeholder="Enter your contact number"
+               pattern="[0-9]{10}" required>
+
+        <br><br>
+
+        <label>Select Courses:</label>
+        <br>
+
+        <input type="checkbox" id="java" name="courses" value="Java">
+        <label for="java">Java</label>
+        <br>
+
+        <input type="checkbox" id="python" name="courses" value="Python">
+        <label for="python">Python</label>
+        <br>
+
+        <input type="checkbox" id="web" name="courses" value="Web Development">
+        <label for="web">Web Development</label>
+        <br>
+
+        <input type="checkbox" id="dsa" name="courses" value="DSA">
+        <label for="dsa">DSA</label>
+
+        <br><br>
+
+        <input type="submit" value="Register">
+
+        <input type="reset" value="Clear">
+
+    </form>
+
+</body>
+</html>
