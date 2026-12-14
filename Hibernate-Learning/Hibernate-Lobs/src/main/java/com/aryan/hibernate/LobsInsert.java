@@ -32,7 +32,6 @@ public class LobsInsert {
 		
 		tx.commit();
 		
-		
 		factory.close();
 	}
 }
