@@ -24,7 +24,7 @@ public class TimeStamping {
 		
 		tx = session.beginTransaction();
 		
-		st.setPrice(1800.0); 
+		st.setPrice(1800.0);
 		st.setExchange("BSE");
 		
 		tx.commit();
