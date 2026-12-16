@@ -173,7 +173,7 @@ public class EmployeeController extends HttpServlet {
 
 		String name = request.getParameter("ename");
 		String salary	= request.getParameter("esal");
-		String addr	= request.getParameter("addr");
+		String addr	= request.getParameter("eaddr");
 		
 		Employee e = new Employee(name, Double.parseDouble(salary),addr);
 		

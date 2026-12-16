@@ -15,7 +15,7 @@ public class DBUtil {
 	private static Connection connection = null;
 	
 	static {
-		HikariConfig config = new HikariConfig("db.properties");
+		HikariConfig config = new HikariConfig();
 		
 		config.setJdbcUrl("jdbc:mysql://localhost:3308/springboot");
 		config.setUsername("admin");
