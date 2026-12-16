@@ -8,7 +8,6 @@ import com.mysql.cj.jdbc.MysqlConnectionPoolDataSource;
 import java.sql.*;
 
 public class MySQLConnectionPoolDemo {
-
 	public static void main(String[] args) throws SQLException, IOException {
 		InputStream is = MySQLConnectionPoolDemo.class.getClassLoader().getResourceAsStream("db.properties");
 		
@@ -24,7 +23,7 @@ public class MySQLConnectionPoolDemo {
 			url = properties.getProperty("jdbcUrl");
 			username = properties.getProperty("username");
 			password = properties.getProperty("password");
-		} catch (IOException e) {
+		} catch (IOException e) { 
 			e.printStackTrace();
 		}
 		
@@ -36,8 +35,8 @@ public class MySQLConnectionPoolDemo {
 		datasource.setPassword(password);
 		
 		//Get the connection object from connection pool
-		Connection connection = datasource.getConnection();
-		System.out.println("Got connection object From connection pool");
+		Connection connection = datasource.getConnection(); 
+		System.out.println("Got connection object From connection pool"); 
 		
 		System.in.read(); // pause the execution till the time customer gives any input
 		
@@ -45,7 +44,6 @@ public class MySQLConnectionPoolDemo {
 		connection.close();
 		System.out.println("Sending back Connection object to Connection Pool");
 	}
-
 }
 
 

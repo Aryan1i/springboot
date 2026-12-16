@@ -12,12 +12,11 @@ public class ConnectionDemo {
 		try {
 			Connection con = DriverManager.getConnection(url, username, password);
 			System.out.println("Connection Established Successfuly " + con);
-		} catch (SQLException e){
+		} catch (SQLException e){ 
 			System.out.println("Some Error Occured");
 		}
 	}
-}
-
+} 
 
 /* OUTPUT
 
