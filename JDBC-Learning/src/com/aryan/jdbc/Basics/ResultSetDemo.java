@@ -15,7 +15,7 @@ public class ResultSetDemo {
 		
 		Connection con = null;
 		Statement stmt = null;
-		ResultSet resultSet = null;
+		ResultSet resultSet = null; 
 		
 		try {
 			con = DriverManager.getConnection(url, username, password);
@@ -27,7 +27,7 @@ public class ResultSetDemo {
 			
 			resultSet = stmt.executeQuery(sqlSelectQuery);
 			
-			while(resultSet.next()){
+			while(resultSet.next()){ 
 				int id = resultSet.getInt("eid");
 				String name = resultSet.getString(2);
 				Double salary = resultSet.getDouble(3);
