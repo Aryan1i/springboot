@@ -22,7 +22,7 @@ public class DateAndTimeApp {
 		
 		Transaction transaction = session.beginTransaction();
 		
-		Person p = new Person(1, "Aryan", LocalDate.of(2026, 9, 24), LocalTime.of(3, 9), LocalDateTime.now());
+		Person p = new Person(1, "Aryan", LocalDate.of(2026, 9, 24), LocalTime.of(3, 9), LocalDateTime.now());  
 		
 		session.persist(p);
 		

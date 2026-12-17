@@ -27,7 +27,7 @@ public class HQLNamedQueryFindAll {
 //		List<Employee> list = query.getResultList();
 //		
 //		for(Employee emp : list) {
-//			System.out.println(emp);
+//			System.out.println(emp); 
 //		}
 		
 		session.createNamedQuery("Employee.findAll", Employee.class).getResultList().forEach(System.out::println);

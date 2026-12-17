@@ -24,7 +24,7 @@ public class Stock {
 	private Integer count;
 	
 	@CreationTimestamp
-	private LocalDateTime openingTime; 
+	private LocalDateTime openingTime;
 	
 	@UpdateTimestamp
 	private LocalDateTime updatedTime;
