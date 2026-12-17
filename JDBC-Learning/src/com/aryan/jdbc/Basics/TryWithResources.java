@@ -12,7 +12,7 @@ public class TryWithResources {
 		
 		try(Connection con = DriverManager.getConnection(url, username, password);
 			Statement stmt = con.createStatement();
-				Scanner scan = new Scanner(System.in);) {
+				Scanner scan = new Scanner(System.in);) { 
 			
 			System.out.println("Enter the employee id which you want to delete");
 			int deleteID = scan.nextInt();
