@@ -34,11 +34,10 @@ public class StatementDemo {
 			System.out.println("Enter the Address of an Employee :: ");
 			String address = scanner.next();
 
-			String nonSelectQuery = String.format("insert into employee values(%d,'%s',%f,'%s')", 
-							id, name, salary,address);
+			String nonSelectQuery = String.format("insert into employee values(%d,'%s',%f,'%s')", id, name, salary,address);
 
-			// 3. Send and execute the query at DBside
-			int noOfRowsAffected = stmt.executeUpdate(nonSelectQuery);
+			// 3. Send and execute the query at DBside 
+			int noOfRowsAffected = stmt.executeUpdate(nonSelectQuery); 
 			
 			if(noOfRowsAffected == 0) {
 				System.out.println("No row Affected");
